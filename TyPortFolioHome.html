@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--By Ty Teegardin for Web Development; December 17th, 2026-->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ty's Portfolio Site</title>
+    <link rel="stylesheet" href="CSS/PortfolioStyle.css">
+    <script src="https://kit.fontawesome.com/e5574828c3.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Chewy&family=Lavishly+Yours&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+    </script>
+</head>
+
+<body>
+    <!-- Navigation Bar, this was the hardest thing to code thanks to javascript. but eventually I got it. -->
+    <nav class="top-nav" id="myTopnav">
+        <a href="TyPortFolioHome.html" class="title active">Ty Teegardin</a>
+        <div class="mylinks">
+        <a href="TyPortfolioWebsites.html" class="link">Websites</a>
+        <a href="TyPortfolioAbout.html" class="link">About</a>
+        <a href="TyPortfolioFuture.html" class="link">Future</a>
+        </div>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i></a>
+    </nav>
+    <article class="container">
+        <!--A couple of semantic tags here and there!-->
+        <header id="webtitle">
+            <h1> Ty's Website Portfolio</h1>
+        </header>
+        <p>This website is meant to represent my web development work and showcase my skills as a programmer.
+            Originally, I was not meant to be in this class, but my dad wanted me to put in this class for the
+            experience. He made the right choice, as I fell in love with this field and would not mind if I do this
+            again.</p>
+        <img src="Assets/Sophie_Cat.png" alt="My cat Sophie" id="sophie">
+    </article>
+    <footer>
+        <!--Footer content-->
+        <p>contact me @ <a href="mailto:tt0981315@otc.edu">tt0981315@otc.edu</a></p>
+    </footer>
+</body>
+
+</html>

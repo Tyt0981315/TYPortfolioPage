@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--By Ty Teegardin for Web Development; December 17th, 2026-->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Future...?</title>
+    <link rel="stylesheet" href="CSS/PortfolioStyle.css">
+    <script src="https://kit.fontawesome.com/e5574828c3.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Chewy&family=Lavishly+Yours&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+<!--Javascript for responsive navigation. *May* work-->
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+    </script>
+</head>
+
+<body>
+    <!-- Navigation Bar, this was the hardest thing to code thanks to javascript. but eventually I got it. -->
+    <nav class="top-nav" id="myTopnav">
+        <a href="TyPortFolioHome.html" class="title">Ty Teegardin</a>
+        <div class="mylinks" id="myLinks">
+        <a href="TyPortfolioWebsites.html" class="link">Websites</a>
+        <a href="TyPortfolioAbout.html" class="link">About</a>
+        <a href="TyPortfolioFuture.html" class="link active">Future</a>
+        </div>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i></a>
+    </nav>
+    <article class="container">
+        <!--Look familiar? This is actually a similar layout to one of my first experimentations of CSS. Even down to the funny monkey picture, now optimized for slower browsers-->
+        <h1>My Future(?)</h1>
+        <p>A lot has changed since I wrote about my future 3 months ago; initially, I said that I have no idea what I
+            want to do after college, but now I have a better idea of what I want to do.
+            Though like I said earlier, I want to major in Graphic Design, but I think finding a job like that without
+            experience would be extremely difficult. Though I have been thinking about working in an ad agency and have
+            been going to Springfield Creatives meetings for inspiration and to meet people in my field.
+            It's not an impossibility though, at least. If I can afford it, I might be able to transfer to Missouri
+            State University to continue my remaining credits, though my navigator claims that my credits do not
+            transfer for some reason. I guess I could try to find classes that are similar to my classes that I have
+            left at OTC if they could transfer. I would also have to find a way to pay for it, like a job.
+            I am using this class to make my portfolio website more attractive to clients, and expand my
+            horizons on designing stuff, this site is mostly for web design, but I may add more content such as page
+            layouts, comic art, and other projects from my previous classes.
+            I have been applying for work study opportunities, so we shall see...
+            Basically, I still want to be a graphic design major and I still want to find out what to do after college.
+            I know about the current landscape with how corporations are indoctrinating the industry with Artificial
+            Intelligence (I know, how original.), but people like the human touch in their designs.</p>
+    </article>
+    <img src="Assets/idontknowwww.jpg" alt="i dont knowwww monkey">
+    <!--Note to self, click copy of path instead of copy relative path-->
+    <footer>
+        <p id="myfooter">contact me @ <a href="mailto:tt0981315@otc.edu">tt0981315@otc.edu</a></p>
+    </footer>
+</body>
+
+</html>
