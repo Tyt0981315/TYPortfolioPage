@@ -22,7 +22,7 @@ body {
 nav {
   background-color: rgb(104, 254, 137);
   color: rgb(0, 0, 0);
-  padding: 7px 20px;
+  box-sizing: border-box;
   margin-bottom: 25px;
   box-shadow: 0px 2px 5px grey;
   font-variant: small-caps;
@@ -80,6 +80,8 @@ footer {
   text-decoration: none;
   gap: 10px;
   font-size: large;
+  position: relative;
+  z-index: 100;
 }
 
 /*Makes the hyperlinks look clickable*/
@@ -100,7 +102,7 @@ footer a {
 }
 
 /*Makes the bar icon hidden by default except for mobile devices*/
-.topnav .icon {
+.top-nav .icon {
   display: none;
 }
 
@@ -194,12 +196,13 @@ Originally I wanted the descriptions and images to be side by side, but I couldn
 
 @media (max-width: 600px) {
 /*Makes the navigation bar responsive for mobile devices. This was the hardest part. Had to make it look good on small screens as well.*/
-  .topnav #myLinks {
+  .top-nav #myLinks {
     display: none;
   }
 
   .top-nav {
     display: block;
+    z-index: 100;
   }
 
   .top-nav a:not(:first-child) {
@@ -220,27 +223,31 @@ Originally I wanted the descriptions and images to be side by side, but I couldn
     display: block;
     right: 0;
     top: 0;
+    position: relative;
+    z-index:200;
   }
 }
 
 @media screen and (max-width: 600px) {
   /*When the screen is less than 600px wide, stack the links and show the menu icon. trying desperately to make this thing work. there two pages on W3 schools about this, but none of them work with the code I have.*/
-  .topnav.responsive {
+  .top-nav.responsive {
     position: relative;
   }
 /*makes the icon appear on the right of the screen*/
-  .topnav.responsive a.icon {
+  .top-nav.responsive a.icon {
     position: absolute;
     right: 0;
     top: 0;
   }
 /*changes the menu into a vertical stack instead of horizontal*/
-  .topnav.responsive a {
+  .top-nav.responsive a {
     float: none;
     display: block;
     text-align: left;
+    color: black;
+    background-color:rgb(104, 254, 137);
   }
-  .topnav.responsive .mylinks {
+  /* .top-nav.responsive .mylinks {
     display: block;
-  }
+  } */
 }

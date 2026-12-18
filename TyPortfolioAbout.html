@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--By Ty Teegardin for Web Development; December 17th, 2026-->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,7 +14,6 @@
         href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Chewy&family=Lavishly+Yours&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
     <style>
-
         /*All of these are a mixture of styles from different sources. Mostly trying to replicate a Wikipedia-style layout. If you want to find more specific styles, check the stylesheet*/
         main {
             width: 80%;
@@ -63,34 +63,34 @@
             font-weight: bold;
         }
 
-.mylinks a {
-  float: left;
-  display: block;
-  color: black;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
-  gap: 10px;
-  font-size: large;
-}
+        .mylinks a {
+            float: left;
+            display: block;
+            color: black;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            gap: 10px;
+            font-size: large;
+        }
 
-/*decorates the nav bar on top of every page. a frankenstein amalgamation of everything I have made and seeing what ticks*/
-nav {
-  background-color: rgb(104, 254, 137);
-  color: rgb(0, 0, 0);
-  padding: 7px 20px;
-  margin-bottom: 25px;
-  box-shadow: 0px 2px 5px grey;
-  font-variant: small-caps;
-  width: 100%;
-  position: sticky;
-  display: flex;
-  align-items: flex-start;
-  justify-content: flex-end;
-  gap: 15px;
-  font-size: large;
-  height: 30px;
-}
+        /*decorates the nav bar on top of every page. a frankenstein amalgamation of everything I have made and seeing what ticks*/
+        nav {
+            background-color: rgb(104, 254, 137);
+            color: rgb(0, 0, 0);
+            box-sizing: border-box;
+            margin-bottom: 25px;
+            box-shadow: 0px 2px 5px grey;
+            font-variant: small-caps;
+            width: 100%;
+            position: sticky;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-end;
+            gap: 15px;
+            font-size: large;
+            height: 30px;
+        }
 
         /*Makes the hyperlinks look clickable*/
         a:hover {
@@ -110,7 +110,7 @@ nav {
         }
 
         /*Makes the bar icon hidden by default except for mobile devices*/
-        .topnav .icon {
+        .top-nav .icon {
             display: none;
         }
 
@@ -122,32 +122,37 @@ nav {
             margin: auto;
         }
 
-        .mobile-nav {
-            overflow: hidden;
-            position: relative;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background-color: rgb(104, 254, 137);
-            padding: 10px;
-        }
-
-        #mobile-nav-list {
-            display: none;
-            padding: 0;
-            margin: 0;
-            background-color: rgb(104, 254, 137);
-        }
-
-        .mobile-nav a {
+        /*Changes the color of the hyperlinks when you are currently on the page*/
+        .active {
+            text-decoration: underline;
+            font-weight: bold;
             color: white;
-            padding: 14px 16px;
-            text-decoration: none;
-            font-size: 17px;
-            display: block;
         }
 
-        .mobile-nav .icon {
+        /*Makes the bar icon hidden by default except for mobile devices*/
+        .top-nav .icon {
+            display: none;
+        }
+
+        /*makes the headings slightly bigger, also practically the logo for the entire website.*/
+        .title {
+            font-size: 2em;
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            background-color: rgb(104, 254, 137);
+            margin: auto;
+            Float: left;
+            box-shadow: 2px 2px 5px grey;
+        }
+
+        /*makes footer anchors look less bad by making them not go out of the footer*/
+        footer a {
+            font-size: 1.2em;
+            text-decoration: none;
+            margin: auto;
+        }
+
+        .top-nav .icon {
             background: black;
             display: block;
             position: absolute;
@@ -191,7 +196,7 @@ nav {
         @media (max-width: 600px) {
 
             /*Makes the navigation bar responsive for mobile devices. This was the hardest part. Had to make it look good on small screens as well.*/
-            .topnav #myLinks {
+            .top-nav #myLinks {
                 display: none;
             }
 
@@ -212,10 +217,6 @@ nav {
                 display: none;
             }
 
-            .bottom {
-                grid-template-columns: 1fr;
-            }
-
             .fa-bars {
                 color: black;
                 display: block;
@@ -227,37 +228,34 @@ nav {
         @media screen and (max-width: 600px) {
 
             /*When the screen is less than 600px wide, stack the links and show the menu icon. trying desperately to make this thing work. there two pages on W3 schools about this, but none of them work with the code I have.*/
-            .topnav.responsive {
+            .top-nav.responsive {
                 position: relative;
             }
 
-            .topnav.responsive a.icon {
+            /*makes the icon appear on the right of the screen*/
+            .top-nav.responsive a.icon {
                 position: absolute;
                 right: 0;
                 top: 0;
             }
 
-            .topnav.responsive a {
+            /*changes the menu into a vertical stack instead of horizontal*/
+            .top-nav.responsive a {
                 float: none;
                 display: block;
                 text-align: left;
+                color: black;
+                background-color: rgb(104, 254, 137);
             }
-        }
-
-        /* targets all elements on page */
-        * {
-            padding: 0;
-            margin: 0;
-            font-family: sans-serif;
         }
     </style>
     <script>
         function myFunction() {
             var x = document.getElementById("myTopnav");
-            if (x.className === "topnav") {
+            if (x.className === "top-nav") {
                 x.className += " responsive";
             } else {
-                x.className = "topnav";
+                x.className = "top-nav";
             }
         }
     </script>
